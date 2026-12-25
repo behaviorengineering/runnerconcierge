@@ -25,3 +25,11 @@ go list -m -f '{{.Dir}}' github.com/behaviorengineering/runnerconcierge
 ```
 
 MUST keep host IDE links pointing at this module's `ai-copilots/` tree. MUST NOT copy skill bodies into a host unless links fail and the user approves copy fallback.
+
+## SonarCloud
+
+This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_runnerconcierge`.
+
+SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
+
+This repository has no `providers/switchyard` submodule, so the Switchyard `sonar.exclusions` entry does not apply.
